@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T01:42:10.315Z",
+ "actualizado": "2026-11-30T07:56:35.908Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
@@ -43,10 +43,10 @@
    "nombre": "Compra Gamer",
    "ok": true,
    "metodo": "catalogo",
-   "ofertas": 124,
+   "ofertas": 123,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-11-30T01:42:10.315Z"
+   "ultimaOk": "2026-11-30T07:56:35.908Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -403,7 +403,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    ],
    "referencia": [],
@@ -412,7 +412,7 @@
      "precio": 849960,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     },
     "cuotas": {
      "n": 3,
@@ -420,7 +420,7 @@
      "total": 944400,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    },
    "historia": [
@@ -510,6 +510,10 @@
     ],
     [
      "2026-11-30T01",
+     849960
+    ],
+    [
+     "2026-11-30T07",
      849960
     ]
    ],
@@ -831,7 +835,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    ],
    "referencia": [],
@@ -840,7 +844,7 @@
      "precio": 3305350,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_ASUS_PRIME_GeForce_RTX_5080_16GB_GDDR7_OC_17111",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     },
     "cuotas": {
      "n": 3,
@@ -848,7 +852,7 @@
      "total": 3672611,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_ASUS_PRIME_GeForce_RTX_5080_16GB_GDDR7_OC_17111",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    },
    "historia": [
@@ -999,6 +1003,10 @@
     [
      "2026-11-30T01",
      3305350
+    ],
+    [
+     "2026-11-30T07",
+     3305350
     ]
    ],
    "enlaces": {
@@ -1064,7 +1072,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    ],
    "referencia": [
@@ -1084,7 +1092,7 @@
      "precio": 207480,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     },
     "cuotas": {
      "n": 3,
@@ -1092,7 +1100,7 @@
      "total": 230533,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    },
    "historia": [
@@ -1287,6 +1295,10 @@
     [
      "2026-11-30T01",
      207480
+    ],
+    [
+     "2026-11-30T07",
+     207480
     ]
    ],
    "enlaces": {
@@ -1338,14 +1350,14 @@
     {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
-     "titulo": "Memoria KLEVV DDR5 32GB (2x16GB) 6000MHz FIT V CL30 IC Hynix White ",
-     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_White_20202",
-     "contado": 988700,
-     "lista": 1098556,
+     "titulo": "Memoria KLEVV DDR5 32GB (2X16GB) 6000MHz URBANE V RGB CL30",
+     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2X16GB_6000MHz_URBANE_V_RGB_CL30_21564",
+     "contado": 1021550,
+     "lista": 1135056,
      "cuotas": {
       "n": 3,
-      "monto": 366185,
-      "total": 1098556,
+      "monto": 378352,
+      "total": 1135056,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -1354,7 +1366,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    ],
    "referencia": [
@@ -1371,18 +1383,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 988700,
+     "precio": 1021550,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_White_20202",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2X16GB_6000MHz_URBANE_V_RGB_CL30_21564",
+     "fecha": "2026-11-30T07:56:35.908Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 366185,
-     "total": 1098556,
+     "monto": 378352,
+     "total": 1135056,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_White_20202",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2X16GB_6000MHz_URBANE_V_RGB_CL30_21564",
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    },
    "historia": [
@@ -1577,6 +1589,10 @@
     [
      "2026-11-30T01",
      988700
+    ],
+    [
+     "2026-11-30T07",
+     1021550
     ]
    ],
    "enlaces": {
@@ -1637,7 +1653,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    ],
    "referencia": [
@@ -1658,7 +1674,7 @@
      "precio": 498026,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     },
     "cuotas": {
      "n": 3,
@@ -1666,7 +1682,7 @@
      "total": 553362,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    },
    "historia": [
@@ -1817,6 +1833,10 @@
     [
      "2026-11-30T01",
      498026
+    ],
+    [
+     "2026-11-30T07",
+     498026
     ]
    ],
    "enlaces": {
@@ -1861,12 +1881,12 @@
      "tiendaId": "compragamer",
      "titulo": "Fuente Deepcool 850W 80 Plus Silver PF850D V2 ATX 3.1 PCIe 5.1",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "contado": 114030,
-     "lista": 126700,
+     "contado": 141400,
+     "lista": 157111,
      "cuotas": {
       "n": 3,
-      "monto": 42233,
-      "total": 126700,
+      "monto": 52370,
+      "total": 157111,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -1875,7 +1895,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    ],
    "referencia": [
@@ -1893,18 +1913,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 114030,
+     "precio": 141400,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 42233,
-     "total": 126700,
+     "monto": 52370,
+     "total": 157111,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    },
    "historia": [
@@ -2079,6 +2099,10 @@
     [
      "2026-11-30T01",
      114030
+    ],
+    [
+     "2026-11-30T07",
+     141400
     ]
    ],
    "enlaces": {
@@ -2121,14 +2145,14 @@
     {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
-     "titulo": "Gabinete Deepcool CC550 4F ARGB 4x120mm ARGB Fans Vidrio Templado",
-     "url": "https://compragamer.com/producto/Gabinete_Deepcool_CC550_4F_ARGB_4x120mm_ARGB_Fans_Vidrio_Templado_20799",
-     "contado": 54321,
-     "lista": 60357,
+     "titulo": "Gabinete Cooler Master Masterbox NR200P White Mini ITX",
+     "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
+     "contado": 57444,
+     "lista": 63827,
      "cuotas": {
       "n": 3,
-      "monto": 20119,
-      "total": 60357,
+      "monto": 21276,
+      "total": 63827,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -2137,7 +2161,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    ],
    "referencia": [
@@ -2155,18 +2179,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 54321,
+     "precio": 57444,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Gabinete_Deepcool_CC550_4F_ARGB_4x120mm_ARGB_Fans_Vidrio_Templado_20799",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
+     "fecha": "2026-11-30T07:56:35.908Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 20119,
-     "total": 60357,
+     "monto": 21276,
+     "total": 63827,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Gabinete_Deepcool_CC550_4F_ARGB_4x120mm_ARGB_Fans_Vidrio_Templado_20799",
-     "fecha": "2026-11-30T01:42:10.315Z"
+     "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
+     "fecha": "2026-11-30T07:56:35.908Z"
     }
    },
    "historia": [
@@ -2341,6 +2365,10 @@
     [
      "2026-11-30T01",
      54321
+    ],
+    [
+     "2026-11-30T07",
+     57444
     ]
    ],
    "enlaces": {
