@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-01T20:23:30.190Z",
+ "actualizado": "2026-12-02T02:34:49.646Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
@@ -46,7 +46,7 @@
    "ofertas": 132,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-01T20:23:30.190Z"
+   "ultimaOk": "2026-12-02T02:34:49.646Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -403,7 +403,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    ],
    "referencia": [],
@@ -412,7 +412,7 @@
      "precio": 857803,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     },
     "cuotas": {
      "n": 3,
@@ -420,7 +420,7 @@
      "total": 953114,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    },
    "historia": [
@@ -539,6 +539,10 @@
     [
      "2026-12-01T20",
      857803
+    ],
+    [
+     "2026-12-02T02",
+     857803
     ]
    ],
    "enlaces": {
@@ -605,7 +609,8 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-01T20:23:30.190Z",
+     "viejo": true
     }
    ],
    "referencia": [
@@ -878,7 +883,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    ],
    "referencia": [],
@@ -887,7 +892,7 @@
      "precio": 3343450,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_VENTUS_3X_OC_17090",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     },
     "cuotas": {
      "n": 3,
@@ -895,7 +900,7 @@
      "total": 3714944,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_VENTUS_3X_OC_17090",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    },
    "historia": [
@@ -1074,6 +1079,10 @@
     [
      "2026-12-01T20",
      3343450
+    ],
+    [
+     "2026-12-02T02",
+     3343450
     ]
    ],
    "enlaces": {
@@ -1139,7 +1148,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    ],
    "referencia": [
@@ -1159,7 +1168,7 @@
      "precio": 209380,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     },
     "cuotas": {
      "n": 3,
@@ -1167,7 +1176,7 @@
      "total": 232644,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    },
    "historia": [
@@ -1390,6 +1399,10 @@
     [
      "2026-12-01T20",
      209380
+    ],
+    [
+     "2026-12-02T02",
+     209380
     ]
    ],
    "enlaces": {
@@ -1457,7 +1470,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    ],
    "referencia": [
@@ -1477,7 +1490,7 @@
      "precio": 1035000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     },
     "cuotas": {
      "n": 3,
@@ -1485,7 +1498,7 @@
      "total": 1150000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    },
    "historia": [
@@ -1708,6 +1721,10 @@
     [
      "2026-12-01T20",
      1035000
+    ],
+    [
+     "2026-12-02T02",
+     1035000
     ]
    ],
    "enlaces": {
@@ -1768,7 +1785,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    ],
    "referencia": [
@@ -1789,7 +1806,7 @@
      "precio": 511288,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     },
     "cuotas": {
      "n": 3,
@@ -1797,7 +1814,7 @@
      "total": 568098,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    },
    "historia": [
@@ -1976,6 +1993,10 @@
     [
      "2026-12-01T20",
      511288
+    ],
+    [
+     "2026-12-02T02",
+     511288
     ]
    ],
    "enlaces": {
@@ -2034,7 +2055,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    ],
    "referencia": [
@@ -2055,7 +2076,7 @@
      "precio": 124300,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     },
     "cuotas": {
      "n": 3,
@@ -2063,7 +2084,7 @@
      "total": 138111,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    },
    "historia": [
@@ -2266,6 +2287,10 @@
     [
      "2026-12-01T20",
      124300
+    ],
+    [
+     "2026-12-02T02",
+     124300
     ]
    ],
    "enlaces": {
@@ -2324,7 +2349,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    ],
    "referencia": [
@@ -2345,7 +2370,7 @@
      "precio": 57978,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     },
     "cuotas": {
      "n": 3,
@@ -2353,7 +2378,7 @@
      "total": 64420,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
-     "fecha": "2026-12-01T20:23:30.190Z"
+     "fecha": "2026-12-02T02:34:49.646Z"
     }
    },
    "historia": [
@@ -2555,6 +2580,10 @@
     ],
     [
      "2026-12-01T20",
+     57978
+    ],
+    [
+     "2026-12-02T02",
      57978
     ]
    ],
