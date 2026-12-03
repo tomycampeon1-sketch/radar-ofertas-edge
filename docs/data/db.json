@@ -1,16 +1,16 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T14:39:24.788Z",
+ "actualizado": "2026-12-03T20:17:30.456Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
    "nombre": "Mercado Libre",
-   "ok": false,
-   "metodo": null,
-   "ofertas": 0,
-   "error": "listado: pide iniciar sesión",
+   "ok": true,
+   "metodo": "extra",
+   "ofertas": 4,
+   "error": null,
    "aporte": null,
-   "ultimaOk": "2026-11-21T06:43:08.233Z"
+   "ultimaOk": "2026-12-03T20:17:30.456Z"
   },
   "fravega": {
    "nombre": "Frávega",
@@ -43,10 +43,10 @@
    "nombre": "Compra Gamer",
    "ok": true,
    "metodo": "catalogo",
-   "ofertas": 132,
+   "ofertas": 125,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-03T14:39:24.788Z"
+   "ultimaOk": "2026-12-03T20:17:30.456Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -382,8 +382,26 @@
     }
    ],
    "nota": "El procesador más rápido para juegos. GTA 6 es pesado de procesador (en consola no pasa de 30 fps por eso).",
-   "imagen": null,
+   "imagen": "https://http2.mlstatic.com/D_NQ_NP_848971-MLA99564224828_122025-F.jpg",
    "ofertas": [
+    {
+     "tienda": "Mercado Libre",
+     "tiendaId": "mercadolibre",
+     "titulo": "Procesador AMD Ryzen 7 9800x3D AM5 de 4,7 GHz (Turbo de 5,2 GHz)",
+     "url": "https://www.mercadolibre.com.ar/p/MLA44455598",
+     "contado": 1033000,
+     "lista": null,
+     "cuotas": {
+      "n": 12,
+      "monto": 86083,
+      "total": 1032996,
+      "sinInteres": true
+     },
+     "via": "mejorescompras.com.ar",
+     "imagen": "https://http2.mlstatic.com/D_NQ_NP_848971-MLA99564224828_122025-F.jpg",
+     "fuente": "auto",
+     "fecha": "2026-12-03T20:17:30.456Z"
+    },
     {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
@@ -403,7 +421,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    ],
    "referencia": [],
@@ -412,7 +430,7 @@
      "precio": 857803,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
      "n": 3,
@@ -420,7 +438,7 @@
      "total": 953114,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -567,6 +585,10 @@
     [
      "2026-12-03T14",
      857803
+    ],
+    [
+     "2026-12-03T20",
+     857803
     ]
    ],
    "enlaces": {
@@ -615,6 +637,24 @@
    "imagen": "https://http2.mlstatic.com/D_NQ_NP_754241-MLA108239681477_032026-F.jpg",
    "ofertas": [
     {
+     "tienda": "Mercado Libre",
+     "tiendaId": "mercadolibre",
+     "titulo": "Procesador gamer AMD Ryzen 7 7800X3D 100-100000910TRAY de 8 núcleos y 5GHz de frecuencia",
+     "url": "https://www.mercadolibre.com.ar/p/MLA66263745",
+     "contado": 710399.4,
+     "lista": null,
+     "cuotas": {
+      "n": 12,
+      "monto": 59200,
+      "total": 710400,
+      "sinInteres": true
+     },
+     "via": "mejorescompras.com.ar",
+     "imagen": "https://http2.mlstatic.com/D_NQ_NP_754241-MLA108239681477_032026-F.jpg",
+     "fuente": "auto",
+     "fecha": "2026-12-03T20:17:30.456Z"
+    },
+    {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
      "titulo": "Procesador AMD Ryzen 7 7800X3D 5.0GHz Turbo AM5 - No incluye cooler",
@@ -651,18 +691,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 732115,
-     "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-02T14:35:00.678Z"
+     "precio": 710399.4,
+     "tienda": "Mercado Libre",
+     "url": "https://www.mercadolibre.com.ar/p/MLA66263745",
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
-     "n": 3,
-     "monto": 271154,
-     "total": 813461,
-     "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-02T14:35:00.678Z"
+     "n": 12,
+     "monto": 59200,
+     "total": 710400,
+     "tienda": "Mercado Libre",
+     "url": "https://www.mercadolibre.com.ar/p/MLA66263745",
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -849,6 +889,10 @@
     [
      "2026-12-02T14",
      732115
+    ],
+    [
+     "2026-12-03T20",
+     710399.4
     ]
    ],
    "enlaces": {
@@ -911,7 +955,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    ],
    "referencia": [],
@@ -920,7 +964,7 @@
      "precio": 3343450,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_VENTUS_3X_OC_17090",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
      "n": 3,
@@ -928,7 +972,7 @@
      "total": 3714944,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_VENTUS_3X_OC_17090",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -1135,6 +1179,10 @@
     [
      "2026-12-03T14",
      3343450
+    ],
+    [
+     "2026-12-03T20",
+     3343450
     ]
    ],
    "enlaces": {
@@ -1182,6 +1230,24 @@
    "imagen": "https://http2.mlstatic.com/D_NQ_NP_874435-MLA99508600998_112025-F.jpg",
    "ofertas": [
     {
+     "tienda": "Mercado Libre",
+     "tiendaId": "mercadolibre",
+     "titulo": "Motherboard Msi Pro B650m-p Am5 3 Color Negro",
+     "url": "https://www.mercadolibre.com.ar/p/MLA29226165",
+     "contado": 567699,
+     "lista": null,
+     "cuotas": {
+      "n": 12,
+      "monto": 47308,
+      "total": 567696,
+      "sinInteres": true
+     },
+     "via": "mejorescompras.com.ar",
+     "imagen": "https://http2.mlstatic.com/D_NQ_NP_874435-MLA99508600998_112025-F.jpg",
+     "fuente": "auto",
+     "fecha": "2026-12-03T20:17:30.456Z"
+    },
+    {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
      "titulo": "Mother Asrock B850M-X R2.0 WIFI AM5 DDR5",
@@ -1200,7 +1266,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    ],
    "referencia": [
@@ -1220,7 +1286,7 @@
      "precio": 209380,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
      "n": 3,
@@ -1228,7 +1294,7 @@
      "total": 232644,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -1479,6 +1545,10 @@
     [
      "2026-12-03T14",
      209380
+    ],
+    [
+     "2026-12-03T20",
+     209380
     ]
    ],
    "enlaces": {
@@ -1528,16 +1598,34 @@
    "imagen": "https://http2.mlstatic.com/D_NQ_NP_895826-MLA117096062821_092026-F.jpg",
    "ofertas": [
     {
+     "tienda": "Mercado Libre",
+     "tiendaId": "mercadolibre",
+     "titulo": "Memoria Ram Gamer CORSAIR VENGEANCE 2x16GB 32GB 6000 DDR5 NEGRA",
+     "url": "https://www.mercadolibre.com.ar/p/MLA78854862",
+     "contado": 1136441,
+     "lista": null,
+     "cuotas": {
+      "n": 12,
+      "monto": 94703,
+      "total": 1136436,
+      "sinInteres": true
+     },
+     "via": "mejorescompras.com.ar",
+     "imagen": "https://http2.mlstatic.com/D_NQ_NP_895826-MLA117096062821_092026-F.jpg",
+     "fuente": "auto",
+     "fecha": "2026-12-03T20:17:30.456Z"
+    },
+    {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
-     "titulo": "Memoria KLEVV DDR5 32GB (2x16GB) 6000MHz FIT V CL30 IC Hynix",
-     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_20201",
-     "contado": 998990,
-     "lista": 1109989,
+     "titulo": "Memoria Patriot DDR5 32GB (2x16GB) 6400MHz Viper Venom CL32",
+     "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
+     "contado": 1035000,
+     "lista": 1150000,
      "cuotas": {
       "n": 3,
-      "monto": 369996,
-      "total": 1109989,
+      "monto": 383333,
+      "total": 1150000,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -1546,7 +1634,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    ],
    "referencia": [
@@ -1563,18 +1651,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 998990,
+     "precio": 1035000,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_20201",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
-     "n": 3,
-     "monto": 369996,
-     "total": 1109989,
-     "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_20201",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "n": 12,
+     "monto": 94703,
+     "total": 1136436,
+     "tienda": "Mercado Libre",
+     "url": "https://www.mercadolibre.com.ar/p/MLA78854862",
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -1825,6 +1913,10 @@
     [
      "2026-12-03T14",
      998990
+    ],
+    [
+     "2026-12-03T20",
+     1035000
     ]
    ],
    "enlaces": {
@@ -1885,7 +1977,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    ],
    "referencia": [
@@ -1906,7 +1998,7 @@
      "precio": 496990,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
      "n": 3,
@@ -1914,7 +2006,7 @@
      "total": 552211,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -2121,6 +2213,10 @@
     [
      "2026-12-03T14",
      496990
+    ],
+    [
+     "2026-12-03T20",
+     496990
     ]
    ],
    "enlaces": {
@@ -2179,7 +2275,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    ],
    "referencia": [
@@ -2200,7 +2296,7 @@
      "precio": 124300,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
      "n": 3,
@@ -2208,7 +2304,7 @@
      "total": 138111,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -2439,6 +2535,10 @@
     [
      "2026-12-03T14",
      124300
+    ],
+    [
+     "2026-12-03T20",
+     124300
     ]
    ],
    "enlaces": {
@@ -2497,7 +2597,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    ],
    "referencia": [
@@ -2518,7 +2618,7 @@
      "precio": 57978,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     },
     "cuotas": {
      "n": 3,
@@ -2526,7 +2626,7 @@
      "total": 64420,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
-     "fecha": "2026-12-03T14:39:24.788Z"
+     "fecha": "2026-12-03T20:17:30.456Z"
     }
    },
    "historia": [
@@ -2757,6 +2857,10 @@
     [
      "2026-12-03T14",
      57978
+    ],
+    [
+     "2026-12-03T20",
+     57978
     ]
    ],
    "enlaces": {
@@ -2772,6 +2876,30 @@
   }
  ],
  "alertas": [
+  {
+   "id": "1m2bcxj",
+   "fecha": "2026-12-03T20:17:30.456Z",
+   "productoId": "cpu-9800x3d",
+   "producto": "Procesador AMD Ryzen 7 9800X3D",
+   "tipo": "cuotas",
+   "titulo": "💳 Procesador AMD Ryzen 7 9800X3D: 12 cuotas sin interés",
+   "mensaje": "12 × $86.083 (total $1.032.996) en Mercado Libre.",
+   "url": "https://www.mercadolibre.com.ar/p/MLA44455598",
+   "tienda": "Mercado Libre",
+   "precio": 1033000
+  },
+  {
+   "id": "s4d571",
+   "fecha": "2026-12-03T20:17:30.456Z",
+   "productoId": "cpu-7800x3d",
+   "producto": "Procesador AMD Ryzen 7 7800X3D (opción más barata)",
+   "tipo": "cuotas",
+   "titulo": "💳 Procesador AMD Ryzen 7 7800X3D (opción más barata): 12 cuotas sin interés",
+   "mensaje": "12 × $59.200 (total $710.400) en Mercado Libre.",
+   "url": "https://www.mercadolibre.com.ar/p/MLA66263745",
+   "tienda": "Mercado Libre",
+   "precio": 710399.4
+  },
   {
    "id": "prc7zp",
    "fecha": "2026-12-03T14:39:24.788Z",
@@ -3025,5 +3153,5 @@
    "precio": 1136441
   }
  ],
- "nuevasEstaVez": 1
+ "nuevasEstaVez": 2
 }
