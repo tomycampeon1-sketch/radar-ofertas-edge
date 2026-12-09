@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T01:40:19.916Z",
+ "actualizado": "2026-12-09T08:11:18.550Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
@@ -43,10 +43,10 @@
    "nombre": "Compra Gamer",
    "ok": true,
    "metodo": "catalogo",
-   "ofertas": 125,
+   "ofertas": 124,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-09T01:40:19.916Z"
+   "ultimaOk": "2026-12-09T08:11:18.550Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -389,12 +389,12 @@
      "tiendaId": "compragamer",
      "titulo": "Procesador AMD Ryzen 7 9800X3D 5.2GHz Turbo AM5 - No Incluye Cooler",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "contado": 1006300,
-     "lista": 1118111,
+     "contado": 826474,
+     "lista": 918304,
      "cuotas": {
       "n": 3,
-      "monto": 372704,
-      "total": 1118111,
+      "monto": 306101,
+      "total": 918304,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -403,24 +403,24 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [],
    "mejor": {
     "contado": {
-     "precio": 1006300,
+     "precio": 826474,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 372704,
-     "total": 1118111,
+     "monto": 306101,
+     "total": 918304,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -655,6 +655,10 @@
     [
      "2026-12-09T01",
      1006300
+    ],
+    [
+     "2026-12-09T08",
+     826474
     ]
    ],
    "enlaces": {
@@ -707,12 +711,12 @@
      "tiendaId": "compragamer",
      "titulo": "Procesador AMD Ryzen 7 7800X3D 5.0GHz Turbo AM5 - No incluye cooler",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "contado": 873150,
-     "lista": 970167,
+     "contado": 657133,
+     "lista": 730148,
      "cuotas": {
       "n": 3,
-      "monto": 323389,
-      "total": 970167,
+      "monto": 243383,
+      "total": 730148,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -721,7 +725,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [
@@ -738,18 +742,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 873150,
+     "precio": 657133,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 323389,
-     "total": 970167,
+     "monto": 243383,
+     "total": 730148,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -964,6 +968,10 @@
     [
      "2026-12-09T01",
      873150
+    ],
+    [
+     "2026-12-09T08",
+     657133
     ]
    ],
    "enlaces": {
@@ -1026,7 +1034,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [],
@@ -1035,7 +1043,7 @@
      "precio": 3343450,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_VENTUS_3X_OC_17090",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
@@ -1043,7 +1051,7 @@
      "total": 3714944,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_VENTUS_3X_OC_17090",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -1338,6 +1346,10 @@
     [
      "2026-12-09T01",
      3343450
+    ],
+    [
+     "2026-12-09T08",
+     3343450
     ]
    ],
    "enlaces": {
@@ -1387,14 +1399,14 @@
     {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
-     "titulo": "Mother Asrock B850M-X R2.0 AM5 DDR5",
-     "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_AM5_DDR5_18916",
-     "contado": 206900,
-     "lista": 229889,
+     "titulo": "Mother Asrock B850M-X R2.0 WIFI AM5 DDR5",
+     "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
+     "contado": 209380,
+     "lista": 232644,
      "cuotas": {
       "n": 3,
-      "monto": 76630,
-      "total": 229889,
+      "monto": 77548,
+      "total": 232644,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -1403,7 +1415,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [
@@ -1420,18 +1432,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 206900,
+     "precio": 209380,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_AM5_DDR5_18916",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 76630,
-     "total": 229889,
+     "monto": 77548,
+     "total": 232644,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_AM5_DDR5_18916",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -1770,6 +1782,10 @@
     [
      "2026-12-09T01",
      206900
+    ],
+    [
+     "2026-12-09T08",
+     209380
     ]
    ],
    "enlaces": {
@@ -1837,7 +1853,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [
@@ -1857,7 +1873,7 @@
      "precio": 1039990,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
@@ -1865,7 +1881,7 @@
      "total": 1155544,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -2204,6 +2220,10 @@
     [
      "2026-12-09T01",
      1039990
+    ],
+    [
+     "2026-12-09T08",
+     1039990
     ]
    ],
    "enlaces": {
@@ -2250,12 +2270,12 @@
      "tiendaId": "compragamer",
      "titulo": "Disco Solido SSD M.2 WD 2TB Green SN350 3200MB/s NVMe PCI-E Gen3 x4",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_WD_2TB_Green_SN350_3200MB_s_NVMe_PCI_E_Gen3_x4_13275",
-     "contado": 484450,
-     "lista": 538278,
+     "contado": 450000,
+     "lista": 500000,
      "cuotas": {
       "n": 3,
-      "monto": 179426,
-      "total": 538278,
+      "monto": 166667,
+      "total": 500000,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -2264,7 +2284,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [
@@ -2282,18 +2302,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 484450,
+     "precio": 450000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_WD_2TB_Green_SN350_3200MB_s_NVMe_PCI_E_Gen3_x4_13275",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 179426,
-     "total": 538278,
+     "monto": 166667,
+     "total": 500000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_WD_2TB_Green_SN350_3200MB_s_NVMe_PCI_E_Gen3_x4_13275",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -2588,6 +2608,10 @@
     [
      "2026-12-09T01",
      484450
+    ],
+    [
+     "2026-12-09T08",
+     450000
     ]
    ],
    "enlaces": {
@@ -2646,7 +2670,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [
@@ -2667,7 +2691,7 @@
      "precio": 119670,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
@@ -2675,7 +2699,7 @@
      "total": 132967,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -2994,6 +3018,10 @@
     [
      "2026-12-09T01",
      119670
+    ],
+    [
+     "2026-12-09T08",
+     119670
     ]
    ],
    "enlaces": {
@@ -3052,7 +3080,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    ],
    "referencia": [
@@ -3073,7 +3101,7 @@
      "precio": 50266,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Kit_Magnum_Tech_MT_K735_Fuente_600W_Teclado_y_Mouse_de_Regalo_20301",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     },
     "cuotas": {
      "n": 3,
@@ -3081,7 +3109,7 @@
      "total": 55851,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Kit_Magnum_Tech_MT_K735_Fuente_600W_Teclado_y_Mouse_de_Regalo_20301",
-     "fecha": "2026-12-09T01:40:19.916Z"
+     "fecha": "2026-12-09T08:11:18.550Z"
     }
    },
    "historia": [
@@ -3400,6 +3428,10 @@
     [
      "2026-12-09T01",
      50266
+    ],
+    [
+     "2026-12-09T08",
+     50266
     ]
    ],
    "enlaces": {
@@ -3415,6 +3447,42 @@
   }
  ],
  "alertas": [
+  {
+   "id": "7j4185",
+   "fecha": "2026-12-09T08:11:18.550Z",
+   "productoId": "cpu-9800x3d",
+   "producto": "Procesador AMD Ryzen 7 9800X3D",
+   "tipo": "baja",
+   "titulo": "📉 Procesador AMD Ryzen 7 9800X3D: $826.474",
+   "mensaje": "Bajó de $1.006.300 a $826.474 en Compra Gamer.",
+   "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
+   "tienda": "Compra Gamer",
+   "precio": 826474
+  },
+  {
+   "id": "1ukl5hz",
+   "fecha": "2026-12-09T08:11:18.550Z",
+   "productoId": "cpu-7800x3d",
+   "producto": "Procesador AMD Ryzen 7 7800X3D (opción más barata)",
+   "tipo": "baja",
+   "titulo": "📉 Procesador AMD Ryzen 7 7800X3D (opción más barata): $657.133",
+   "mensaje": "Bajó de $873.150 a $657.133 en Compra Gamer.",
+   "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
+   "tienda": "Compra Gamer",
+   "precio": 657133
+  },
+  {
+   "id": "rvu6vn",
+   "fecha": "2026-12-09T08:11:18.550Z",
+   "productoId": "ssd-2tb",
+   "producto": "SSD NVMe 2 TB",
+   "tipo": "baja",
+   "titulo": "📉 SSD NVMe 2 TB: $450.000",
+   "mensaje": "Bajó de $484.450 a $450.000 en Compra Gamer.",
+   "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_WD_2TB_Green_SN350_3200MB_s_NVMe_PCI_E_Gen3_x4_13275",
+   "tienda": "Compra Gamer",
+   "precio": 450000
+  },
   {
    "id": "1ud0g1t",
    "fecha": "2026-12-08T19:22:52.058Z",
@@ -3740,5 +3808,5 @@
    "precio": 1136441
   }
  ],
- "nuevasEstaVez": 0
+ "nuevasEstaVez": 3
 }
