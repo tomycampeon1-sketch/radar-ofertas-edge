@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-11T02:01:26.901Z",
+ "actualizado": "2026-12-11T08:10:46.319Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
@@ -46,7 +46,7 @@
    "ofertas": 118,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-11T02:01:26.901Z"
+   "ultimaOk": "2026-12-11T08:10:46.319Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -403,7 +403,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [],
@@ -412,7 +412,7 @@
      "precio": 834071,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -420,7 +420,7 @@
      "total": 926746,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -687,6 +687,10 @@
     [
      "2026-12-11T02",
      834071
+    ],
+    [
+     "2026-12-11T08",
+     834071
     ]
    ],
    "enlaces": {
@@ -753,7 +757,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [
@@ -773,7 +777,7 @@
      "precio": 663153,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -781,7 +785,7 @@
      "total": 736837,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -1028,6 +1032,10 @@
     [
      "2026-12-11T02",
      663153
+    ],
+    [
+     "2026-12-11T08",
+     663153
     ]
    ],
    "enlaces": {
@@ -1090,7 +1098,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [],
@@ -1099,7 +1107,7 @@
      "precio": 3374050,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -1107,7 +1115,7 @@
      "total": 3748944,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -1434,6 +1442,10 @@
     [
      "2026-12-11T02",
      3374050
+    ],
+    [
+     "2026-12-11T08",
+     3374050
     ]
    ],
    "enlaces": {
@@ -1499,7 +1511,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [
@@ -1519,7 +1531,7 @@
      "precio": 211328,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -1527,7 +1539,7 @@
      "total": 234809,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Asrock_B850M_X_R2_0_WIFI_AM5_DDR5_18917",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -1898,6 +1910,10 @@
     [
      "2026-12-11T02",
      211328
+    ],
+    [
+     "2026-12-11T08",
+     211328
     ]
    ],
    "enlaces": {
@@ -1965,7 +1981,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [
@@ -1985,7 +2001,7 @@
      "precio": 1022800,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2X16GB_6000MHz_URBANE_V_White_RGB_CL30_21591",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -1993,7 +2009,7 @@
      "total": 1136444,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2X16GB_6000MHz_URBANE_V_White_RGB_CL30_21591",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -2364,6 +2380,10 @@
     [
      "2026-12-11T02",
      1022800
+    ],
+    [
+     "2026-12-11T08",
+     1022800
     ]
    ],
    "enlaces": {
@@ -2424,7 +2444,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [
@@ -2445,7 +2465,7 @@
      "precio": 499200,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -2453,7 +2473,7 @@
      "total": 554667,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -2780,6 +2800,10 @@
     [
      "2026-12-11T02",
      499200
+    ],
+    [
+     "2026-12-11T08",
+     499200
     ]
    ],
    "enlaces": {
@@ -2838,7 +2862,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [
@@ -2859,7 +2883,7 @@
      "precio": 120750,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -2867,7 +2891,7 @@
      "total": 134167,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -3218,6 +3242,10 @@
     [
      "2026-12-11T02",
      120750
+    ],
+    [
+     "2026-12-11T08",
+     120750
     ]
    ],
    "enlaces": {
@@ -3276,7 +3304,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    ],
    "referencia": [
@@ -3297,7 +3325,7 @@
      "precio": 58511,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     },
     "cuotas": {
      "n": 3,
@@ -3305,7 +3333,7 @@
      "total": 65012,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Cooler_Master_Masterbox_NR200P_White_Mini_ITX_13237",
-     "fecha": "2026-12-11T02:01:26.901Z"
+     "fecha": "2026-12-11T08:10:46.319Z"
     }
    },
    "historia": [
@@ -3655,6 +3683,10 @@
     ],
     [
      "2026-12-11T02",
+     58511
+    ],
+    [
+     "2026-12-11T08",
      58511
     ]
    ],
