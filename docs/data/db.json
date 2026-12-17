@@ -1,16 +1,16 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T17:21:14.089Z",
+ "actualizado": "2026-12-17T00:13:23.663Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
    "nombre": "Mercado Libre",
-   "ok": false,
-   "metodo": null,
-   "ofertas": 0,
-   "error": "listado: pide iniciar sesión",
+   "ok": true,
+   "metodo": "listado",
+   "ofertas": 17,
+   "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-03T20:17:30.456Z"
+   "ultimaOk": "2026-12-17T00:13:23.663Z"
   },
   "fravega": {
    "nombre": "Frávega",
@@ -43,10 +43,10 @@
    "nombre": "Compra Gamer",
    "ok": true,
    "metodo": "catalogo",
-   "ofertas": 113,
+   "ofertas": 114,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-16T17:21:14.089Z"
+   "ultimaOk": "2026-12-17T00:13:23.663Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -215,14 +215,63 @@
    },
    "extra": [],
    "nota": null,
-   "imagen": null,
-   "ofertas": [],
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_777386-CBT114243192766_082026-E.webp",
+   "ofertas": [
+    {
+     "tienda": "Mercado Libre",
+     "tiendaId": "mercadolibre",
+     "titulo": "Consola Sony Playstation 5 Pro 2tb Digital 4k Wifi7",
+     "url": "https://www.mercadolibre.com.ar/consola-sony-playstation-5-pro-2tb-digital-4k-wifi7/p/MLA2097246420",
+     "contado": 2033959,
+     "lista": null,
+     "cuotas": null,
+     "via": null,
+     "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_777386-CBT114243192766_082026-E.webp",
+     "fuente": "auto",
+     "fecha": "2026-12-17T00:13:23.663Z"
+    },
+    {
+     "tienda": "Mercado Libre",
+     "tiendaId": "mercadolibre",
+     "titulo": "Sony Playstation 5 Pro 2tb Soy Gamer",
+     "url": "https://www.mercadolibre.com.ar/sony-playstation-5-pro-2tb-soy-gamer/up/MLAU2841701235",
+     "contado": 3999999,
+     "lista": null,
+     "cuotas": {
+      "n": 3,
+      "monto": 1333333,
+      "total": 3999999,
+      "sinInteres": true
+     },
+     "via": null,
+     "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_746171-MLA122964018755_122026-E.webp",
+     "fuente": "auto",
+     "fecha": "2026-12-17T00:13:23.663Z"
+    }
+   ],
    "referencia": [],
    "mejor": {
-    "contado": null,
-    "cuotas": null
+    "contado": {
+     "precio": 2033959,
+     "tienda": "Mercado Libre",
+     "url": "https://www.mercadolibre.com.ar/consola-sony-playstation-5-pro-2tb-digital-4k-wifi7/p/MLA2097246420",
+     "fecha": "2026-12-17T00:13:23.663Z"
+    },
+    "cuotas": {
+     "n": 3,
+     "monto": 1333333,
+     "total": 3999999,
+     "tienda": "Mercado Libre",
+     "url": "https://www.mercadolibre.com.ar/sony-playstation-5-pro-2tb-soy-gamer/up/MLAU2841701235",
+     "fecha": "2026-12-17T00:13:23.663Z"
+    }
    },
-   "historia": [],
+   "historia": [
+    [
+     "2026-12-17T00",
+     2033959
+    ]
+   ],
    "enlaces": {
     "mercadolibre": "https://listado.mercadolibre.com.ar/playstation-5-pro",
     "fravega": "https://www.fravega.com/l/?keyword=PlayStation%205%20Pro",
@@ -403,7 +452,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [],
@@ -412,7 +461,7 @@
      "precio": 813760,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -420,7 +469,7 @@
      "total": 904178,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -751,6 +800,10 @@
     [
      "2026-12-16T17",
      813760
+    ],
+    [
+     "2026-12-17T00",
+     813760
     ]
    ],
    "enlaces": {
@@ -817,7 +870,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [
@@ -837,7 +890,7 @@
      "precio": 652051,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -845,7 +898,7 @@
      "total": 724501,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -1156,6 +1209,10 @@
     [
      "2026-12-16T17",
      652051
+    ],
+    [
+     "2026-12-17T00",
+     652051
     ]
    ],
    "enlaces": {
@@ -1218,7 +1275,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [],
@@ -1227,7 +1284,7 @@
      "precio": 3374050,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -1235,7 +1292,7 @@
      "total": 3748944,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -1626,6 +1683,10 @@
     [
      "2026-12-16T17",
      3374050
+    ],
+    [
+     "2026-12-17T00",
+     3374050
     ]
    ],
    "enlaces": {
@@ -1691,7 +1752,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [
@@ -1711,7 +1772,7 @@
      "precio": 210320,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_ASUS_PRIME_B650M_A_II_AM5_DDR5_14799",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -1719,7 +1780,7 @@
      "total": 233689,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_ASUS_PRIME_B650M_A_II_AM5_DDR5_14799",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -2154,6 +2215,10 @@
     [
      "2026-12-16T17",
      210320
+    ],
+    [
+     "2026-12-17T00",
+     210320
     ]
    ],
    "enlaces": {
@@ -2221,7 +2286,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [
@@ -2241,7 +2306,7 @@
      "precio": 1043650,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -2249,7 +2314,7 @@
      "total": 1159611,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6400MHz_Viper_Venom_CL32_21283",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -2684,6 +2749,10 @@
     [
      "2026-12-16T17",
      1043650
+    ],
+    [
+     "2026-12-17T00",
+     1043650
     ]
    ],
    "enlaces": {
@@ -2744,7 +2813,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [
@@ -2765,7 +2834,7 @@
      "precio": 497700,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -2773,7 +2842,7 @@
      "total": 553000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -3164,6 +3233,10 @@
     [
      "2026-12-16T17",
      497700
+    ],
+    [
+     "2026-12-17T00",
+     497700
     ]
    ],
    "enlaces": {
@@ -3222,7 +3295,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [
@@ -3243,7 +3316,7 @@
      "precio": 108732,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -3251,7 +3324,7 @@
      "total": 120813,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -3666,6 +3739,10 @@
     [
      "2026-12-16T17",
      108732
+    ],
+    [
+     "2026-12-17T00",
+     108732
     ]
    ],
    "enlaces": {
@@ -3724,7 +3801,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    ],
    "referencia": [
@@ -3745,7 +3822,7 @@
      "precio": 54337,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Deepcool_CC550_4F_ARGB_4x120mm_ARGB_Fans_Vidrio_Templado_20799",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     },
     "cuotas": {
      "n": 3,
@@ -3753,7 +3830,7 @@
      "total": 60374,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Deepcool_CC550_4F_ARGB_4x120mm_ARGB_Fans_Vidrio_Templado_20799",
-     "fecha": "2026-12-16T17:21:14.089Z"
+     "fecha": "2026-12-17T00:13:23.663Z"
     }
    },
    "historia": [
@@ -4167,6 +4244,10 @@
     ],
     [
      "2026-12-16T17",
+     54337
+    ],
+    [
+     "2026-12-17T00",
      54337
     ]
    ],
