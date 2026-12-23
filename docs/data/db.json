@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T13:57:00.010Z",
+ "actualizado": "2026-12-23T23:05:10.284Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
@@ -43,10 +43,10 @@
    "nombre": "Compra Gamer",
    "ok": true,
    "metodo": "catalogo",
-   "ofertas": 110,
+   "ofertas": 107,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-23T13:57:00.010Z"
+   "ultimaOk": "2026-12-23T23:05:10.284Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -408,7 +408,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [],
@@ -417,7 +417,7 @@
      "precio": 813760,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -425,7 +425,7 @@
      "total": 904178,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -836,6 +836,10 @@
     [
      "2026-12-23T13",
      813760
+    ],
+    [
+     "2026-12-23T23",
+     813760
     ]
    ],
    "enlaces": {
@@ -902,7 +906,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [
@@ -922,7 +926,7 @@
      "precio": 695993,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -930,7 +934,7 @@
      "total": 773326,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -1321,6 +1325,10 @@
     [
      "2026-12-23T13",
      695993
+    ],
+    [
+     "2026-12-23T23",
+     695993
     ]
    ],
    "enlaces": {
@@ -1383,7 +1391,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [],
@@ -1392,7 +1400,7 @@
      "precio": 3920650,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -1400,7 +1408,7 @@
      "total": 4356278,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -1871,6 +1879,10 @@
     [
      "2026-12-23T13",
      3920650
+    ],
+    [
+     "2026-12-23T23",
+     3920650
     ]
    ],
    "enlaces": {
@@ -1936,7 +1948,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [
@@ -1956,7 +1968,7 @@
      "precio": 210343,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_ASUS_PRIME_B650M_A_II_AM5_DDR5_14799",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -1964,7 +1976,7 @@
      "total": 233714,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_ASUS_PRIME_B650M_A_II_AM5_DDR5_14799",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -2479,6 +2491,10 @@
     [
      "2026-12-23T13",
      210343
+    ],
+    [
+     "2026-12-23T23",
+     210343
     ]
    ],
    "enlaces": {
@@ -2546,7 +2562,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [
@@ -2566,7 +2582,7 @@
      "precio": 995300,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_White_20202",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -2574,7 +2590,7 @@
      "total": 1105889,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_White_20202",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -3089,6 +3105,10 @@
     [
      "2026-12-23T13",
      995300
+    ],
+    [
+     "2026-12-23T23",
+     995300
     ]
    ],
    "enlaces": {
@@ -3149,7 +3169,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [
@@ -3170,7 +3190,7 @@
      "precio": 497700,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -3178,7 +3198,7 @@
      "total": 553000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -3649,6 +3669,10 @@
     [
      "2026-12-23T13",
      497700
+    ],
+    [
+     "2026-12-23T23",
+     497700
     ]
    ],
    "enlaces": {
@@ -3707,7 +3731,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [
@@ -3728,7 +3752,7 @@
      "precio": 108724,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -3736,7 +3760,7 @@
      "total": 120804,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -4231,6 +4255,10 @@
     [
      "2026-12-23T13",
      108724
+    ],
+    [
+     "2026-12-23T23",
+     108724
     ]
    ],
    "enlaces": {
@@ -4289,7 +4317,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    ],
    "referencia": [
@@ -4310,7 +4338,7 @@
      "precio": 56659,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Zalman_M4_SE_Black_6x120mm_FRGB_Fan_21019",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     },
     "cuotas": {
      "n": 3,
@@ -4318,7 +4346,7 @@
      "total": 62954,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Zalman_M4_SE_Black_6x120mm_FRGB_Fan_21019",
-     "fecha": "2026-12-23T13:57:00.010Z"
+     "fecha": "2026-12-23T23:05:10.284Z"
     }
    },
    "historia": [
@@ -4812,6 +4840,10 @@
     ],
     [
      "2026-12-23T13",
+     56659
+    ],
+    [
+     "2026-12-23T23",
      56659
     ]
    ],
