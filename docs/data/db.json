@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T07:17:35.031Z",
+ "actualizado": "2026-12-29T20:03:42.386Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
@@ -43,10 +43,10 @@
    "nombre": "Compra Gamer",
    "ok": true,
    "metodo": "catalogo",
-   "ofertas": 98,
+   "ofertas": 104,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2026-12-29T07:17:35.031Z"
+   "ultimaOk": "2026-12-29T20:03:42.386Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -399,12 +399,12 @@
      "tiendaId": "compragamer",
      "titulo": "Procesador AMD Ryzen 7 9800X3D 5.2GHz Turbo AM5 - No Incluye Cooler",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "contado": 813760,
-     "lista": 904178,
+     "contado": 1015550,
+     "lista": 1128389,
      "cuotas": {
       "n": 3,
-      "monto": 301393,
-      "total": 904178,
+      "monto": 376130,
+      "total": 1128389,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -413,24 +413,24 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [],
    "mejor": {
     "contado": {
-     "precio": 813760,
+     "precio": 1015550,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 301393,
-     "total": 904178,
+     "monto": 376130,
+     "total": 1128389,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -905,6 +905,10 @@
     [
      "2026-12-29T07",
      813760
+    ],
+    [
+     "2026-12-29T20",
+     1015550
     ]
    ],
    "enlaces": {
@@ -957,12 +961,12 @@
      "tiendaId": "compragamer",
      "titulo": "Procesador AMD Ryzen 7 7800X3D 5.0GHz Turbo AM5 - No incluye cooler",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "contado": 695993,
-     "lista": 773326,
+     "contado": 881150,
+     "lista": 979056,
      "cuotas": {
       "n": 3,
-      "monto": 257775,
-      "total": 773326,
+      "monto": 326352,
+      "total": 979056,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -971,7 +975,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [
@@ -988,18 +992,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 695993,
+     "precio": 881150,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 257775,
-     "total": 773326,
+     "monto": 326352,
+     "total": 979056,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_7800X3D_5_0GHz_Turbo_AM5_No_incluye_cooler_14664",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -1454,6 +1458,10 @@
     [
      "2026-12-29T07",
      695993
+    ],
+    [
+     "2026-12-29T20",
+     881150
     ]
    ],
    "enlaces": {
@@ -1516,7 +1524,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [],
@@ -1525,7 +1533,7 @@
      "precio": 3920650,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
@@ -1533,7 +1541,7 @@
      "total": 4356278,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -2068,6 +2076,10 @@
     [
      "2026-12-29T07",
      3920650
+    ],
+    [
+     "2026-12-29T20",
+     3920650
     ]
    ],
    "enlaces": {
@@ -2133,7 +2145,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [
@@ -2153,7 +2165,7 @@
      "precio": 210343,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_ASUS_PRIME_B650M_A_II_AM5_DDR5_14799",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
@@ -2161,7 +2173,7 @@
      "total": 233714,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_ASUS_PRIME_B650M_A_II_AM5_DDR5_14799",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -2740,6 +2752,10 @@
     [
      "2026-12-29T07",
      210343
+    ],
+    [
+     "2026-12-29T20",
+     210343
     ]
    ],
    "enlaces": {
@@ -2807,7 +2823,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [
@@ -2827,7 +2843,7 @@
      "precio": 995300,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_White_20202",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
@@ -2835,7 +2851,7 @@
      "total": 1105889,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_White_20202",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -3414,6 +3430,10 @@
     [
      "2026-12-29T07",
      995300
+    ],
+    [
+     "2026-12-29T20",
+     995300
     ]
    ],
    "enlaces": {
@@ -3474,7 +3494,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [
@@ -3495,7 +3515,7 @@
      "precio": 497700,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
@@ -3503,7 +3523,7 @@
      "total": 553000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -4038,6 +4058,10 @@
     [
      "2026-12-29T07",
      497700
+    ],
+    [
+     "2026-12-29T20",
+     497700
     ]
    ],
    "enlaces": {
@@ -4096,7 +4120,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [
@@ -4117,7 +4141,7 @@
      "precio": 105990,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
@@ -4125,7 +4149,7 @@
      "total": 117767,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -4684,6 +4708,10 @@
     [
      "2026-12-29T07",
      105990
+    ],
+    [
+     "2026-12-29T20",
+     105990
     ]
    ],
    "enlaces": {
@@ -4726,14 +4754,14 @@
     {
      "tienda": "Compra Gamer",
      "tiendaId": "compragamer",
-     "titulo": "Gabinete Zalman M4 SE Black 6x120mm FRGB Fan",
-     "url": "https://compragamer.com/producto/Gabinete_Zalman_M4_SE_Black_6x120mm_FRGB_Fan_21019",
-     "contado": 55990,
-     "lista": 62211,
+     "titulo": "Gabinete Antec VX310 RGB Black 4x120mm Vidrio Templado ",
+     "url": "https://compragamer.com/producto/Gabinete_Antec_VX310_RGB_Black_4x120mm_Vidrio_Templado_18607",
+     "contado": 54650,
+     "lista": 60722,
      "cuotas": {
       "n": 3,
-      "monto": 20737,
-      "total": 62211,
+      "monto": 20241,
+      "total": 60722,
       "sinInteres": true,
       "medios": [
        "Tarjetas de crédito (precio de lista)"
@@ -4742,7 +4770,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    ],
    "referencia": [
@@ -4760,18 +4788,18 @@
    ],
    "mejor": {
     "contado": {
-     "precio": 55990,
+     "precio": 54650,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Gabinete_Zalman_M4_SE_Black_6x120mm_FRGB_Fan_21019",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "url": "https://compragamer.com/producto/Gabinete_Antec_VX310_RGB_Black_4x120mm_Vidrio_Templado_18607",
+     "fecha": "2026-12-29T20:03:42.386Z"
     },
     "cuotas": {
      "n": 3,
-     "monto": 20737,
-     "total": 62211,
+     "monto": 20241,
+     "total": 60722,
      "tienda": "Compra Gamer",
-     "url": "https://compragamer.com/producto/Gabinete_Zalman_M4_SE_Black_6x120mm_FRGB_Fan_21019",
-     "fecha": "2026-12-29T07:17:35.031Z"
+     "url": "https://compragamer.com/producto/Gabinete_Antec_VX310_RGB_Black_4x120mm_Vidrio_Templado_18607",
+     "fecha": "2026-12-29T20:03:42.386Z"
     }
    },
    "historia": [
@@ -5330,6 +5358,10 @@
     [
      "2026-12-29T07",
      55990
+    ],
+    [
+     "2026-12-29T20",
+     54650
     ]
    ],
    "enlaces": {
