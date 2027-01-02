@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2027-01-02T06:34:32.130Z",
+ "actualizado": "2027-01-02T18:30:18.487Z",
  "inflacionMensual": 2,
  "tiendas": {
   "mercadolibre": {
@@ -46,7 +46,7 @@
    "ofertas": 110,
    "error": null,
    "aporte": null,
-   "ultimaOk": "2027-01-02T06:34:32.130Z"
+   "ultimaOk": "2027-01-02T18:30:18.487Z"
   },
   "venex": {
    "nombre": "Venex",
@@ -432,7 +432,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [],
@@ -441,7 +441,7 @@
      "precio": 868900,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     },
     "cuotas": {
      "n": 3,
@@ -449,7 +449,7 @@
      "total": 965444,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_9800X3D_5_2GHz_Turbo_AM5_No_Incluye_Cooler_16708",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    },
    "historia": [
@@ -956,6 +956,10 @@
     [
      "2027-01-02T06",
      868900
+    ],
+    [
+     "2027-01-02T18",
+     868900
     ]
    ],
    "enlaces": {
@@ -1041,7 +1045,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [
@@ -1556,6 +1560,10 @@
     [
      "2027-01-02T06",
      773900
+    ],
+    [
+     "2027-01-02T18",
+     773900
     ]
    ],
    "enlaces": {
@@ -1618,7 +1626,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [],
@@ -1627,7 +1635,7 @@
      "precio": 3920650,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     },
     "cuotas": {
      "n": 3,
@@ -1635,7 +1643,7 @@
      "total": 4356278,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5080_16GB_GDDR7_SHADOW_3X_OC_17524",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    },
    "historia": [
@@ -2202,6 +2210,10 @@
     [
      "2027-01-02T06",
      3920650
+    ],
+    [
+     "2027-01-02T18",
+     3920650
     ]
    ],
    "enlaces": {
@@ -2286,7 +2298,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [
@@ -2306,7 +2318,7 @@
      "precio": 204550,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Gigabyte_B650M_D3HP_AM5_DDR5_OUTLET_22859",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     },
     "cuotas": {
      "n": 3,
@@ -2314,7 +2326,7 @@
      "total": 227278,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Mother_Gigabyte_B650M_D3HP_AM5_DDR5_OUTLET_22859",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    },
    "historia": [
@@ -2925,6 +2937,10 @@
     [
      "2027-01-02T06",
      204550
+    ],
+    [
+     "2027-01-02T18",
+     204550
     ]
    ],
    "enlaces": {
@@ -3011,7 +3027,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [
@@ -3031,7 +3047,7 @@
      "precio": 1031262,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Memoria_Patriot_DDR5_32GB_2x16GB_6000MHz_Viper_Elite_5_Black_White_CL30_XMP_3_0_AMD_EXPO_17056",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     },
     "cuotas": {
      "n": 12,
@@ -3650,6 +3666,10 @@
     [
      "2027-01-02T06",
      1031262
+    ],
+    [
+     "2027-01-02T18",
+     1031262
     ]
    ],
    "enlaces": {
@@ -3710,7 +3730,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [
@@ -3731,7 +3751,7 @@
      "precio": 497700,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     },
     "cuotas": {
      "n": 3,
@@ -3739,7 +3759,7 @@
      "total": 553000,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Crucial_2TB_E100_5000MB_s_NVMe_PCI_E_Gen4_x4_19558",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    },
    "historia": [
@@ -4306,6 +4326,10 @@
     [
      "2027-01-02T06",
      497700
+    ],
+    [
+     "2027-01-02T18",
+     497700
     ]
    ],
    "enlaces": {
@@ -4364,7 +4388,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [
@@ -4385,7 +4409,7 @@
      "precio": 105990,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     },
     "cuotas": {
      "n": 3,
@@ -4393,7 +4417,7 @@
      "total": 117767,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Fuente_Deepcool_850W_80_Plus_Silver_PF850D_V2_ATX_3_1_PCIe_5_1_22412",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    },
    "historia": [
@@ -4984,6 +5008,10 @@
     [
      "2027-01-02T06",
      105990
+    ],
+    [
+     "2027-01-02T18",
+     105990
     ]
    ],
    "enlaces": {
@@ -5042,7 +5070,7 @@
      "via": null,
      "imagen": null,
      "fuente": "auto",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    ],
    "referencia": [
@@ -5063,7 +5091,7 @@
      "precio": 55990,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Zalman_M4_SE_Black_6x120mm_FRGB_Fan_21019",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     },
     "cuotas": {
      "n": 3,
@@ -5071,7 +5099,7 @@
      "total": 62211,
      "tienda": "Compra Gamer",
      "url": "https://compragamer.com/producto/Gabinete_Zalman_M4_SE_Black_6x120mm_FRGB_Fan_21019",
-     "fecha": "2027-01-02T06:34:32.130Z"
+     "fecha": "2027-01-02T18:30:18.487Z"
     }
    },
    "historia": [
@@ -5662,6 +5690,10 @@
     [
      "2027-01-02T06",
      55990
+    ],
+    [
+     "2027-01-02T18",
+     55990
     ]
    ],
    "enlaces": {
@@ -5988,18 +6020,6 @@
    "url": "https://www.mercadolibre.com.ar/p/MLA66263745",
    "tienda": "Mercado Libre",
    "precio": 710399.4
-  },
-  {
-   "id": "prc7zp",
-   "fecha": "2026-12-03T14:39:24.788Z",
-   "productoId": "ram-32-ddr5",
-   "producto": "Memoria 32 GB DDR5 6000 (2x16)",
-   "tipo": "baja",
-   "titulo": "📉 Memoria 32 GB DDR5 6000 (2x16): $998.990",
-   "mensaje": "Bajó de $1.035.000 a $998.990 en Compra Gamer.",
-   "url": "https://compragamer.com/producto/Memoria_KLEVV_DDR5_32GB_2x16GB_6000MHz_FIT_V_CL30_IC_Hynix_20201",
-   "tienda": "Compra Gamer",
-   "precio": 998990
   }
  ],
  "nuevasEstaVez": 0
